@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/LeeCheryn/Test-Pull-Request/blob/master/ClassDiagram-CloneGITHUB.jpg)
